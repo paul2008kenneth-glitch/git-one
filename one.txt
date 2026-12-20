@@ -1,1 +1,3 @@
 one
+this is file one /n it was created by me /n it for pratical
+am trying to improve my git and github skill
